@@ -1,0 +1,24 @@
+{
+  "title": "Superconductivity Mastery",
+  "upload_type": "lesson",
+  "description": "An interactive course in superconductivity, type I and type II, from zero resistance to the research frontier.",
+  "creators": [
+    {
+      "name": "Shukla, Gokaran",
+      "orcid": "0000-0001-9332-3332"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Gokaran-Shukla/superconductivity-course",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://gokaran-shukla.github.io/superconductivity-course/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ],
+  "license": "cc-by-4.0"
+}

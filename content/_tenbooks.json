@@ -1,0 +1,638 @@
+{
+ "tinkham": [
+  [
+   "1",
+   "Historical overview"
+  ],
+  [
+   "2",
+   "Introduction to electrodynamics of superconductors"
+  ],
+  [
+   "3",
+   "The BCS theory"
+  ],
+  [
+   "4",
+   "Ginzburg–Landau theory"
+  ],
+  [
+   "5",
+   "Magnetic properties of classic type II superconductors"
+  ],
+  [
+   "6",
+   "Josephson effect I: basic phenomena and applications"
+  ],
+  [
+   "7",
+   "Josephson effect II: phenomena unique to small junctions"
+  ],
+  [
+   "8",
+   "Fluctuation effects"
+  ],
+  [
+   "9",
+   "The high-temperature superconductors"
+  ],
+  [
+   "10",
+   "Special topics"
+  ],
+  [
+   "11",
+   "Nonequilibrium superconductivity"
+  ]
+ ],
+ "rose": [
+  [
+   "1",
+   "Zero resistance"
+  ],
+  [
+   "2",
+   "Perfect diamagnetism"
+  ],
+  [
+   "3",
+   "Electrodynamics"
+  ],
+  [
+   "4",
+   "The critical magnetic field"
+  ],
+  [
+   "5",
+   "Thermodynamics of the transition"
+  ],
+  [
+   "6",
+   "The intermediate state"
+  ],
+  [
+   "7",
+   "Transport currents in superconductors"
+  ],
+  [
+   "8",
+   "Superconducting properties of small specimens"
+  ],
+  [
+   "9",
+   "The microscopic theory of superconductivity"
+  ],
+  [
+   "10",
+   "Tunneling and the energy gap"
+  ],
+  [
+   "11",
+   "Coherence of the electron-pair wave; quantum interference"
+  ],
+  [
+   "12",
+   "The mixed state"
+  ],
+  [
+   "13",
+   "Critical currents of type-II superconductors"
+  ],
+  [
+   "14",
+   "High-temperature superconductors"
+  ]
+ ],
+ "degennes": [
+  [
+   "1",
+   "Fundamental properties"
+  ],
+  [
+   "2",
+   "Magnetic properties of first kind superconductors"
+  ],
+  [
+   "3",
+   "Magnetic properties of second kind superconductors"
+  ],
+  [
+   "4",
+   "Description of the condensed state"
+  ],
+  [
+   "5",
+   "The self-consistent field method"
+  ],
+  [
+   "6",
+   "Phenomenological Landau–Ginsburg equations"
+  ],
+  [
+   "7",
+   "Microscopic analysis of the Landau–Ginsburg equations"
+  ],
+  [
+   "8",
+   "Effects of strong magnetic fields and of magnetic impurities"
+  ]
+ ],
+ "schrieffer": [
+  [
+   "1",
+   "Introduction"
+  ],
+  [
+   "2",
+   "The pairing theory of superconductivity"
+  ],
+  [
+   "3",
+   "Applications of the pairing theory"
+  ],
+  [
+   "4",
+   "Electron–ion system"
+  ],
+  [
+   "5",
+   "Field-theoretic methods in the many-body problem"
+  ],
+  [
+   "6",
+   "Elementary excitations in normal metals"
+  ],
+  [
+   "7",
+   "Field-theoretic methods applied to superconductivity"
+  ],
+  [
+   "8",
+   "Electromagnetic properties of superconductors"
+  ]
+ ],
+ "annett": [
+  [
+   "1",
+   "Bose–Einstein condensates"
+  ],
+  [
+   "2",
+   "Superfluid helium-4"
+  ],
+  [
+   "3",
+   "Superconductivity"
+  ],
+  [
+   "4",
+   "The Ginzburg–Landau model"
+  ],
+  [
+   "5",
+   "The macroscopic coherent state"
+  ],
+  [
+   "6",
+   "The BCS theory of superconductivity"
+  ],
+  [
+   "7",
+   "Superfluid helium-3 and unconventional superconductivity"
+  ]
+ ],
+ "poole": [
+  [
+   "1",
+   "Properties of the normal state"
+  ],
+  [
+   "2",
+   "Phenomenon of superconductivity"
+  ],
+  [
+   "3",
+   "Transport properties"
+  ],
+  [
+   "4",
+   "Thermodynamic properties"
+  ],
+  [
+   "5",
+   "Magnetic properties"
+  ],
+  [
+   "6",
+   "Ginzburg–Landau phenomenological theory"
+  ],
+  [
+   "7",
+   "Bardeen–Cooper–Schrieffer microscopic theory"
+  ],
+  [
+   "8",
+   "Type I superconductivity and the intermediate state"
+  ],
+  [
+   "9",
+   "Type II superconductivity"
+  ],
+  [
+   "10",
+   "Irreversible magnetic properties"
+  ],
+  [
+   "11",
+   "Magnetic penetration depth"
+  ],
+  [
+   "12",
+   "Upper critical field with magnetic and non-magnetic scattering"
+  ],
+  [
+   "13",
+   "Energy gap and tunneling"
+  ],
+  [
+   "14",
+   "Spectroscopic properties"
+  ],
+  [
+   "15",
+   "Classical superconductors"
+  ],
+  [
+   "16",
+   "Cuprate high-Tc superconductors"
+  ],
+  [
+   "17",
+   "Noncuprate superconductors"
+  ],
+  [
+   "18",
+   "London penetration depth in iron base superconductors"
+  ]
+ ],
+ "ketterson": [
+  [
+   "1",
+   "Introduction"
+  ],
+  [
+   "2",
+   "The London–London equation"
+  ],
+  [
+   "3",
+   "Pippard's equation"
+  ],
+  [
+   "4",
+   "Thermodynamics of a type I superconductor"
+  ],
+  [
+   "5",
+   "The intermediate state"
+  ],
+  [
+   "6",
+   "Surface energy between a normal and a superconducting metal"
+  ],
+  [
+   "7",
+   "Quantized vorticity"
+  ],
+  [
+   "8",
+   "Type II superconductivity"
+  ],
+  [
+   "9",
+   "The Ginzburg–Landau theory"
+  ],
+  [
+   "10",
+   "The upper critical field of a type II superconductor"
+  ],
+  [
+   "11",
+   "The anisotropic superconductor"
+  ],
+  [
+   "12",
+   "Thin superconducting slabs"
+  ],
+  [
+   "13",
+   "Surface superconductivity"
+  ],
+  [
+   "14",
+   "The type II superconductor for H just below Hc2"
+  ],
+  [
+   "15",
+   "The Josephson effects"
+  ],
+  [
+   "16",
+   "The Josephson lattice in 1D"
+  ],
+  [
+   "17",
+   "Vortex structure in layered superconductors"
+  ],
+  [
+   "18",
+   "Granular superconductors: the Josephson lattice in 2D and 3D"
+  ],
+  [
+   "19",
+   "Wave propagation in Josephson junctions, superlattices, and arrays"
+  ],
+  [
+   "20",
+   "Flux pinning and flux motion"
+  ],
+  [
+   "21",
+   "Time-dependent G–L theory"
+  ],
+  [
+   "22",
+   "Fluctuation effects"
+  ],
+  [
+   "23",
+   "G–L theory of an unconventional superfluid"
+  ],
+  [
+   "24",
+   "Landau Fermi liquid theory"
+  ],
+  [
+   "25",
+   "The Cooper problem"
+  ],
+  [
+   "26",
+   "The BCS theory of the superconducting ground state"
+  ],
+  [
+   "27",
+   "Elementary excitations: the Bogoliubov–Valatin transformation"
+  ],
+  [
+   "28",
+   "Thermodynamic properties by the Bogoliubov–Valatin method"
+  ],
+  [
+   "29",
+   "Quasiparticle tunneling"
+  ],
+  [
+   "30",
+   "Pair tunneling: the microscopic theory of the Josephson effects"
+  ],
+  [
+   "31",
+   "Simplified discussion of pairing mechanisms"
+  ],
+  [
+   "32",
+   "The effect of Coulomb repulsion on Tc"
+  ],
+  [
+   "33",
+   "The two-band superconductor"
+  ],
+  [
+   "34",
+   "Time-dependent perturbations"
+  ],
+  [
+   "35",
+   "Nonequilibrium superconductivity"
+  ],
+  [
+   "36",
+   "Bogoliubov's self-consistent potential equations"
+  ],
+  [
+   "37",
+   "Self-consistency conditions and the free energy"
+  ],
+  [
+   "38",
+   "Linearized self-consistency condition and the correlation function"
+  ],
+  [
+   "39",
+   "Behavior of the correlation function in the clean and dirty limits"
+  ],
+  [
+   "40",
+   "The self-consistency condition"
+  ],
+  [
+   "41",
+   "Effects involving electron spin"
+  ],
+  [
+   "42",
+   "Boundary conditions"
+  ],
+  [
+   "43",
+   "The proximity effect at zero field"
+  ],
+  [
+   "44",
+   "The proximity effect in a magnetic field"
+  ],
+  [
+   "45",
+   "Derivation of the G–L theory"
+  ],
+  [
+   "46",
+   "Gauge invariance: diamagnetism in the low field limit"
+  ],
+  [
+   "47",
+   "The quasiclassical case"
+  ],
+  [
+   "48",
+   "The isolated vortex line"
+  ],
+  [
+   "49",
+   "Time-dependent Bogoliubov equations"
+  ],
+  [
+   "50",
+   "The response of a superconductor to an electromagnetic field"
+  ],
+  [
+   "51",
+   "The Bogoliubov equations for an unconventional superfluid"
+  ],
+  [
+   "52",
+   "Mean potentials, density matrices, and distribution functions in a uniform superfluid"
+  ],
+  [
+   "53",
+   "Superfluid helium-3"
+  ],
+  [
+   "54",
+   "Collective modes in normal and superfluid Fermi systems"
+  ]
+ ],
+ "fossheim": [
+  [
+   "1",
+   "What is superconductivity? A brief overview"
+  ],
+  [
+   "2",
+   "Superconducting materials"
+  ],
+  [
+   "3",
+   "Fermi liquids and attractive interactions"
+  ],
+  [
+   "4",
+   "The superconducting state: an electronic condensate"
+  ],
+  [
+   "5",
+   "Weak links and Josephson effects"
+  ],
+  [
+   "6",
+   "London approximation to Ginzburg–Landau theory"
+  ],
+  [
+   "7",
+   "Applications of Ginzburg–Landau theory (spatially varying)"
+  ],
+  [
+   "8",
+   "More on the flux-line system"
+  ],
+  [
+   "9",
+   "Two-dimensional superconductivity: vortex-pair unbinding"
+  ],
+  [
+   "10",
+   "Dual description of the superconducting phase transition"
+  ],
+  [
+   "11",
+   "Small scale applications"
+  ],
+  [
+   "12",
+   "Superconducting wire and cable technology"
+  ],
+  [
+   "13",
+   "Topical contributions"
+  ]
+ ],
+ "mangin": [
+  [
+   "1",
+   "Introduction"
+  ],
+  [
+   "2",
+   "London theory"
+  ],
+  [
+   "3",
+   "The non-local Pippard equations"
+  ],
+  [
+   "4",
+   "Thermodynamics of type I superconductors"
+  ],
+  [
+   "5",
+   "The intermediate state of type I superconductors"
+  ],
+  [
+   "6",
+   "Type II superconductors"
+  ],
+  [
+   "7",
+   "Fields and currents in type II superconductors: models of the critical state"
+  ],
+  [
+   "8",
+   "Cooper pairs: principal results of BCS theory"
+  ],
+  [
+   "9",
+   "Coherence and the flux quantum"
+  ],
+  [
+   "10",
+   "The Josephson effect"
+  ],
+  [
+   "11",
+   "Superconducting quantum interference device (SQUID)"
+  ],
+  [
+   "12",
+   "Josephson junctions in a magnetic field"
+  ]
+ ],
+ "combescot": [
+  [
+   "1",
+   "Phenomenology"
+  ],
+  [
+   "2",
+   "The BCS theory"
+  ],
+  [
+   "3",
+   "Thermodynamics of the BCS theory"
+  ],
+  [
+   "4",
+   "Response to an external perturbation"
+  ],
+  [
+   "5",
+   "Macroscopic effects"
+  ],
+  [
+   "6",
+   "Ginzburg–Landau theory"
+  ],
+  [
+   "7",
+   "Bose–Einstein condensation"
+  ],
+  [
+   "8",
+   "The BEC–BCS crossover"
+  ],
+  [
+   "9",
+   "Strong coupling superconductivity"
+  ]
+ ]
+}
